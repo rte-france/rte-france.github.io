@@ -19,4 +19,6 @@ The Linux kernel is an open-source core that manages hardware and system resourc
 
 RTE contributes to the linux kernel by submitting patches for issues detected while working on the [SEAPATH project](https://opensource.rte-france.com/projects/seapath).
 
-Example: [Fix Advantech watchdog driver in kernel 6.6](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6eb28a38f6478a650c7e76b2d6910669615d8a62)
+Examples:
+ - [Fix Advantech watchdog driver in kernel 6.6](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6eb28a38f6478a650c7e76b2d6910669615d8a62)
+ - [Backport the fair_server fixes to kernels 6.12 and 6.18](https://lore.kernel.org/stable/20261120181949.7528-1-fcarli@gmail.com/#t)
