@@ -22,3 +22,4 @@ RTE contributes to the linux kernel by submitting patches for issues detected wh
 Examples:
  - [Fix Advantech watchdog driver in kernel 6.6](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=6eb28a38f6478a650c7e76b2d6910669615d8a62)
  - [Backport the fair_server fixes to kernels 6.12 and 6.18](https://lore.kernel.org/stable/20261120181949.7528-1-fcarli@gmail.com/#t)
+ - [Fix packet delays on veth interfaces with PREEMPT_RT](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ff60ff141a3cb1edc2be4fc539b4dadd1caa99ab)
